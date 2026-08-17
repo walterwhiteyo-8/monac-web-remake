@@ -1,0 +1,147 @@
+@font-face {
+  font-family: neue;
+  src: url(NeueMachina-Regular.woff2);
+}
+
+@font-face {
+  font-family: manrope;
+  src: url(Manrope-VariableFont_wght.woff2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: black;
+}
+
+.hero {
+  background-image: url('photos/background-1.jpeg');
+  height: 100vh;
+  background-size: cover;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  font-family: neue;
+  margin: 5px 10px;
+}
+
+.nav1 {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  color: white;
+  gap: 25px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.nav2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+}
+
+.logo {
+  filter: brightness(0) invert(1);
+  height: 25px;
+}
+
+.nav3 {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  color: white;
+  gap: 25px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.navBtn {
+  background-color: rgb(111, 45, 245);
+  color: white;
+  border: white 1.5px solid;
+  height: 30px;
+  width: 80px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.gemDiv {
+  margin-top: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 25px;
+}
+
+.gem {
+  height: 150px;
+  ;
+}
+
+.tagLine {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  font-family: neue;
+  font-weight: bolder;
+  font-size: 20px;
+  padding-left: 29px;
+}
+
+#subLine {
+  padding-top: 5px;
+  font-family: manrope;
+  font-size: small;
+}
+
+#skill {
+  color: rgb(111, 45, 245);
+}
+
+#tagBtn {
+  background-color: black;
+  color: white;
+  border: 1.5px solid white;
+  border-radius: 25px;
+  margin-top: 50px;
+  height: 30px;
+  width: 120px;
+  cursor: pointer;
+}
+
+.about {
+  background-color: black;
+  font-family: manrope;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  height: 120px;
+  width: auto;
+  padding-left: 20px;
+  color: rgb(111, 45, 245);
+}
+
+#line {
+  height: 20px;
+  border: solid white 1px;
+}
+.aboutPara {
+  color: white;
+  font-size: 13px;
+}
